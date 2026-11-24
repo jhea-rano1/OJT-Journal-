@@ -384,7 +384,7 @@ export default function WeeklyReport() {
       <ConfirmDialog
         open={Boolean(deleteTarget)}
         title="Delete weekly report?"
-        message={deleteTarget ? `This will permanently delete the report for Week ${deleteTarget.week_number}.` : ''}
+        message={deleteTarget ?`This will permanently delete the report for Week ${deleteTarget.week_number}.` : ''}
         busy={deleting}
         withReason
         reasonLabel="Reason for deletion"
