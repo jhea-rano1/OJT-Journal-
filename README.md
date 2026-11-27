@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OJT Journal Management System
 
 A complete On-the-Job Training journal system for college students. It records daily journal entries, attendance, weekly accomplishments, learning reflections, photos, supervisor evaluations, and generates a verified OJT completion certificate.
@@ -539,3 +540,6 @@ For a quick demonstration, temporarily set required hours to a small value (for 
 - Login or session failures: confirm the API is running, cookies are enabled, and `SESSION_SECRET` is configured. Restarting the API clears in-memory sessions, so sign in again after a restart.
 - Reset all data: stop the API, delete `ojt-journal-api/server/database/ojt.db` and the files in `ojt-journal-api/server/uploads`, then start the API again. The tables are recreated automatically. All accounts and OJT records will be removed.
 - If the frontend shows an old build, run `npm run build` again inside `ojt-journal-app` and restart the API.
+=======
+# OJT-Journal-
+>>>>>>> 4a70373129d261051bcdd0488c2131b077915907
