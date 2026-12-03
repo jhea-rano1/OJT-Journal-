@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+
+.env
+**/.env
+
+cookies.txt
+**/cookies.txt
+
+*.db
+*.sqlite
+*.sqlite3
+
+ojt-journal-api/server/uploads/
